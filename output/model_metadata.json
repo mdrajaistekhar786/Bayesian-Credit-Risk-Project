@@ -1,0 +1,32 @@
+{
+  "target": "default",
+  "default_definition": "credit_risk == 0",
+  "risk_threshold": 0.3,
+  "numeric_features": [
+    "log_amount",
+    "duration_years",
+    "amount_per_month",
+    "age",
+    "installment_rate",
+    "present_residence",
+    "number_credits",
+    "people_liable"
+  ],
+  "categorical_features": [
+    "status",
+    "credit_history",
+    "purpose",
+    "savings",
+    "employment_duration",
+    "personal_status_sex",
+    "other_debtors",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "job",
+    "telephone",
+    "foreign_worker"
+  ],
+  "processed_feature_count": 49,
+  "random_state": 42
+}

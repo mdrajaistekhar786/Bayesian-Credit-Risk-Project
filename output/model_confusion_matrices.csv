@@ -1,0 +1,5 @@
+Model,TN,FP,FN,TP
+Bayesian Logistic Regression,102,38,12,48
+Logistic Regression,103,37,12,48
+Random Forest,90,50,14,46
+Gradient Boosting,99,41,14,46

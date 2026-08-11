@@ -1,2 +1,0 @@
-customer_id,posterior_mean,ci_95,p_risky,verdict
-unknown,0.2773,"(0.1226, 0.4582)",0.3718,LOW RISK
